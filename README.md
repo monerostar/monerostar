@@ -20,7 +20,7 @@ I contribute with small, verified changes — docs, Windows + Linux operator rea
 
 | Repo | What |
 |------|------|
-| [monero-fleet-console](https://github.com/monerostar/monero-fleet-console) | Read-only Hive + HashVault + monerod fleet status (CLI + HTML) |
+| [monero-fleet-console](https://github.com/monerostar/monero-fleet-console) | Read-only Hive + HashVault + monerod fleet status (CLI + HTML). Phone/fleet-tg control, weekday privacy lottery and weekend HashVault flips, SSH-tunnel monerod health |
 | [hermes-windows-lab](https://github.com/monerostar/hermes-windows-lab) | Hermes learning docs + multi-profile stack map (Windows-first; multi-OS notes) |
 
 ---
