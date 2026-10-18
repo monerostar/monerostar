@@ -38,6 +38,7 @@ I contribute with small, verified changes — docs, Windows + Linux operator rea
 - [monero#10976](https://github.com/monero-project/monero/pull/10976) / [#10984](https://github.com/monero-project/monero/pull/10984) — restore-date / device UX: path review (no competing PR)
 
 **Hermes (NousResearch)**
+- [hermes-agent#102047](https://github.com/NousResearch/hermes-agent/pull/102047) — hide `nvidia-smi` console windows on Windows hardware polls
 - [hermes-agent#71609](https://github.com/NousResearch/hermes-agent/pull/71609) — honor `inherit_mcp_toolsets=false` on full parent inherit
 - [hermes-agent#72010](https://github.com/NousResearch/hermes-agent/pull/72010) — treat path literals as opaque (no segment respelling)
 - [hermes-agent#71591](https://github.com/NousResearch/hermes-agent/pull/71591) — make canonical `run_tests.sh` work on native Windows
