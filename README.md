@@ -22,6 +22,7 @@ I contribute with small, verified changes — docs, Windows + Linux operator rea
 |------|------|
 | [monero-fleet-console](https://github.com/monerostar/monero-fleet-console) | Read-only Hive + HashVault + monerod fleet status (CLI + HTML). Stdlib-only Python, fail-only watchdog, empty env templates — guardrails first |
 | [hermes-windows-lab](https://github.com/monerostar/hermes-windows-lab) | Hermes learning docs + multi-profile stack map (Windows-first; multi-OS notes) |
+| [monero-decoy-vectors](https://github.com/monerostar/monero-decoy-vectors) | Deterministic reference vectors for wallet2's gamma decoy selector: block-pinned mainnet snapshot (node-verified checksum), documented RNG spec, golden test vectors, faithful reference implementation. Built answering a Rust wallet builder on a dev thread |
 
 Also tracking and using: [asimons81/hermes-a2a-bridge](https://github.com/asimons81/hermes-a2a-bridge) (upstream I follow — not my code).
 
